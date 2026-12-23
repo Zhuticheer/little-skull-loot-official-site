@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhuticheer.github.io/little-skull-loot-official-site/sitemap.xml
